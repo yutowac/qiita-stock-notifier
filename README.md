@@ -17,7 +17,7 @@ Qiita のストックを分析して、**「後回しにしている技術」** 
 ##  ディレクトリ構成
 
 ```plaintext
-qiita-backlog-notifier/
+qiita-stock-notifier/
 ├─ .github/
 │   └─ workflows/
 │       └─ qiita_backlog.yml      # GitHub Actions ワークフロー定義
